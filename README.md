@@ -125,6 +125,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Aditya-2215/Leetcode/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0012-integer-to-roman/) | Medium |
 | [0060-permutation-sequence](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Hard/0060-permutation-sequence/) | Hard |
 | [0062-unique-paths](https://github.com/Aditya-2215/Leetcode/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/Aditya-2215/Leetcode/tree/main/0279-perfect-squares/) | Medium |
@@ -373,6 +374,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Aditya-2215/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya-2215/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0012-integer-to-roman/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/Aditya-2215/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0139-word-break](https://github.com/Aditya-2215/Leetcode/tree/main/0139-word-break/) | Medium |
 | [0242-valid-anagram](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/0242-valid-anagram/) | Easy |
@@ -478,6 +480,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya-2215/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Aditya-2215/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0012-integer-to-roman](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0012-integer-to-roman/) | Medium |
 | [0020-valid-parentheses](https://github.com/Aditya-2215/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Hard/0032-longest-valid-parentheses/) | Hard |
 | [0072-edit-distance](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0072-edit-distance/) | Medium |
