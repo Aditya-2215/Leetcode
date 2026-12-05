@@ -537,6 +537,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Aditya-2215/Leetcode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Aditya-2215/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Aditya-2215/Leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Aditya-2215/Leetcode/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Aditya-2215/Leetcode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Aditya-2215/Leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -564,6 +565,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -926,6 +928,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aditya-2215/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aditya-2215/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Memoization
 | Problem Name | Difficulty |
