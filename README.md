@@ -555,6 +555,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -768,6 +769,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Aditya-2215/Leetcode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Aditya-2215/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
