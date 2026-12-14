@@ -997,6 +997,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Aditya-2215/Leetcode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/Aditya-2215/Leetcode/tree/main/0595-big-countries/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/Aditya-2215/Leetcode/tree/main/0596-classes-with-at-least-5-students/) | Easy |
+| [0601-human-traffic-of-stadium](https://github.com/Aditya-2215/Leetcode/tree/main/MySQL/Hard/0601-human-traffic-of-stadium/) | Hard |
 | [0607-sales-person](https://github.com/Aditya-2215/Leetcode/tree/main/0607-sales-person/) | Easy |
 | [0608-tree-node](https://github.com/Aditya-2215/Leetcode/tree/main/MySQL/Medium/0608-tree-node/) | Medium |
 | [0610-triangle-judgement](https://github.com/Aditya-2215/Leetcode/tree/main/0610-triangle-judgement/) | Easy |
