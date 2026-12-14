@@ -986,6 +986,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [0185-department-top-three-salaries](https://github.com/Aditya-2215/Leetcode/tree/main/MySQL/Hard/0185-department-top-three-salaries/) | Hard |
 | [0196-delete-duplicate-emails](https://github.com/Aditya-2215/Leetcode/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/Aditya-2215/Leetcode/tree/main/0197-rising-temperature/) | Easy |
+| [0262-trips-and-users](https://github.com/Aditya-2215/Leetcode/tree/main/MySQL/Hard/0262-trips-and-users/) | Hard |
 | [0511-game-play-analysis-i](https://github.com/Aditya-2215/Leetcode/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/Aditya-2215/Leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Aditya-2215/Leetcode/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
