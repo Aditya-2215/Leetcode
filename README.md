@@ -130,6 +130,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | [0062-unique-paths](https://github.com/Aditya-2215/Leetcode/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/Aditya-2215/Leetcode/tree/main/0279-perfect-squares/) | Medium |
 | [0292-nim-game](https://github.com/Aditya-2215/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/Aditya-2215/Leetcode/tree/main/0486-predict-the-winner/) | Medium |
@@ -1071,6 +1072,7 @@ or connect on [LinkedIn](https://www.linkedin.com/in/yourprofile)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Aditya-2215/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aditya-2215/Leetcode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
